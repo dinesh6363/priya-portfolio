@@ -1,0 +1,17 @@
+.footer {
+  padding: var(--space-2xl) 0;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  margin-top: var(--space-4xl);
+}
+
+.footer p {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.footer .heart {
+  color: var(--accent-tertiary);
+  display: inline-block;
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
